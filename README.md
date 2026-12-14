@@ -83,13 +83,10 @@ My mechanical engineering background shapes how I approach software development:
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white)
 ![Sequelize](https://img.shields.io/badge/Sequelize-2379BD?style=for-the-badge&amp;logo=sequelize&amp;logoColor=white)
 
-### 🔐 Validation & security
+### 🔐 Validation, Testing & security
 
 ![Zod](https://img.shields.io/badge/Zod-334480?style=for-the-badge&amp;logo=zod&amp;logoColor=8DA2FF)
 ![bcryptjs](https://img.shields.io/badge/bcryptjs-4A5568?style=for-the-badge)
-
-### 🧪 Testing
-
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&amp;logo=jest&amp;logoColor=white)
 ![Supertest](https://img.shields.io/badge/Supertest-334480?style=for-the-badge&amp;logoColor=white)
 
