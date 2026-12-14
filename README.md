@@ -1,7 +1,15 @@
 <!-- Profile repository: bondanilham/bondanilham -->
 
+<a href="https://ilham.bond/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-bondan-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-bondan-light.svg">
+    <img alt="Bondan Ilham Akbar — Full-Stack Developer and Mechanical Engineer" src="./assets/header-bondan-dark.svg" width="100%">
+  </picture>
+</a>
+
 <p align="center">
-  <img width="100%" src="./assets/header.svg" alt="Bondan Ilham Akbar — Full-Stack Developer and Mechanical Engineer" />
+  <sub>Full-stack development · Backend systems · Real-time applications · AI integration</sub>
 </p>
 
 <p align="center">
