@@ -42,7 +42,7 @@ My mechanical engineering background shapes how I approach software development:
 
 ---
 
-## 🧰 Technologies
+## 🛠 Technologies
 
 ### 💻 Languages & markup
 
