@@ -30,7 +30,7 @@
 
 ---
 
-## About
+## 👋 About
 
 I'm a **Full-Stack JavaScript Developer** and a Mechanical Engineering graduate from Universitas Gadjah Mada.
 
@@ -42,9 +42,9 @@ My mechanical engineering background shapes how I approach software development:
 
 ---
 
-## Technologies
+## 🧰 Technologies
 
-### Languages & markup
+### 💻 Languages & markup
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white)
@@ -53,7 +53,7 @@ My mechanical engineering background shapes how I approach software development:
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white)
 
-### Frontend & mobile
+### 📱 Frontend & mobile
 
 ![React](https://img.shields.io/badge/React-334480?style=for-the-badge&amp;logo=react&amp;logoColor=8DA2FF)
 ![Next.js](https://img.shields.io/badge/Next.js-171C28?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white)
@@ -63,7 +63,7 @@ My mechanical engineering background shapes how I approach software development:
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-334480?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=8DA2FF)
 ![Apollo Client](https://img.shields.io/badge/Apollo_Client-311C87?style=for-the-badge&amp;logo=apollographql&amp;logoColor=white)
 
-### Backend & APIs
+### ⚙️ Backend & APIs
 
 ![Node.js](https://img.shields.io/badge/Node.js-334480?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=8DA2FF)
 ![Express.js](https://img.shields.io/badge/Express.js-303846?style=for-the-badge&amp;logo=express&amp;logoColor=white)
@@ -75,7 +75,7 @@ My mechanical engineering background shapes how I approach software development:
 ![OAuth](https://img.shields.io/badge/OAuth-4285F4?style=for-the-badge&amp;logo=auth0&amp;logoColor=white)
 ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&amp;logo=axios&amp;logoColor=white)
 
-### Databases & data management
+### 🗄️ Databases & data management
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334480?style=for-the-badge&amp;logo=postgresql&amp;logoColor=8DA2FF)
 ![MongoDB](https://img.shields.io/badge/MongoDB-166534?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white)
@@ -83,23 +83,27 @@ My mechanical engineering background shapes how I approach software development:
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white)
 ![Sequelize](https://img.shields.io/badge/Sequelize-2379BD?style=for-the-badge&amp;logo=sequelize&amp;logoColor=white)
 
-### Validation & security
+### 🔐 Validation & security
 
 ![Zod](https://img.shields.io/badge/Zod-334480?style=for-the-badge&amp;logo=zod&amp;logoColor=8DA2FF)
 ![bcryptjs](https://img.shields.io/badge/bcryptjs-4A5568?style=for-the-badge)
 
-### AI, cloud & integrations
-
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-334480?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=8DA2FF)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazonwebservices&amp;logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white)
-
-### Testing
+### 🧪 Testing
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&amp;logo=jest&amp;logoColor=white)
 ![Supertest](https://img.shields.io/badge/Supertest-334480?style=for-the-badge&amp;logoColor=white)
 
-### Tools & platforms
+### 🤖 AI / APIs
+
+![Gemini](https://img.shields.io/badge/Gemini-334480?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=8DA2FF)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&amp;logo=openai&amp;logoColor=white)
+
+### ☁️ Cloud
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazonwebservices&amp;logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white)
+
+### 🛠️ Tools & platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-171C28?style=for-the-badge&amp;logo=github&amp;logoColor=white)
@@ -111,13 +115,13 @@ My mechanical engineering background shapes how I approach software development:
 
 ---
 
-## Selected Projects
+## 🚀 Selected Projects
 
 <table>
   <tbody>
     <tr>
       <td width="50%" valign="top">
-        <h3><a href="https://bastionfall.ilham.bond/">Bastionfall</a></h3>
+        <h3>🏰 <a href="https://bastionfall.ilham.bond/">Bastionfall</a></h3>
         <p><strong>Fantasy City Defense Game</strong></p>
         <p>A strategy game where players manage resources, upgrade their city, and defend against monster attacks across 100 days.</p>
         <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>MongoDB</code> <code>Zod</code> <code>JWT</code> <code>Google Gemini</code></p>
@@ -129,7 +133,7 @@ My mechanical engineering background shapes how I approach software development:
         </ul>
       </td>
       <td width="50%" valign="top">
-        <h3><a href="https://audio-dealer.ilham.bond/">Audio Dealer</a></h3>
+        <h3>🎧 <a href="https://audio-dealer.ilham.bond/">Audio Dealer</a></h3>
         <p><strong>Audio Products E-Commerce Application</strong></p>
         <p>An e-commerce application for browsing and discovering audio products with product variations, search, sorting, and wishlists.</p>
         <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>MongoDB</code> <code>JWT</code></p>
@@ -143,7 +147,7 @@ My mechanical engineering background shapes how I approach software development:
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3><a href="https://smart-hammer.ilham.bond/">Smart Hammer</a></h3>
+        <h3>🔨 <a href="https://smart-hammer.ilham.bond/">Smart Hammer</a></h3>
         <p><strong>AI-Powered Real-Time Auction Platform</strong></p>
         <p>A collaborative auction application with live bidding, bidder tracking, auction history, and an AI-powered product assistant.</p>
         <p><code>React</code> <code>Redux Toolkit</code> <code>Node.js</code> <code>Express.js</code> <code>PostgreSQL</code> <code>Socket.IO</code></p>
@@ -156,7 +160,7 @@ My mechanical engineering background shapes how I approach software development:
         <p><strong>My contribution:</strong> Backend development in a team of two.</p>
       </td>
       <td width="50%" valign="top">
-        <h3>MukaBuku</h3>
+        <h3>📱 MukaBuku</h3>
         <p><strong>Android Social Media Application</strong></p>
         <p>A mobile social media application inspired by Facebook, allowing users to share posts, interact, and connect with others.</p>
         <p><code>React Native</code> <code>Apollo Client</code> <code>Node.js</code> <code>Apollo Server</code> <code>GraphQL</code> <code>MongoDB</code></p>
@@ -171,7 +175,7 @@ My mechanical engineering background shapes how I approach software development:
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3><a href="https://omakase.ilham.bond/">Omakase</a></h3>
+        <h3>🍱 <a href="https://omakase.ilham.bond/">Omakase</a></h3>
         <p><strong>AI-Powered Recipe Generator</strong></p>
         <p>An application that turns manually entered ingredients or fridge photos into recipe suggestions.</p>
         <p><code>React</code> <code>Express.js</code> <code>PostgreSQL</code> <code>Google Vision</code> <code>AI Integration</code></p>
@@ -190,7 +194,7 @@ My mechanical engineering background shapes how I approach software development:
 
 ---
 
-## GitHub Activity
+## 📊 GitHub Activity
 
 <p align="center">
   <img width="70%" src="https://github-readme-stats.vercel.app/api?username=bondanilham&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=8DA2FF&amp;text_color=C9D1D9&amp;icon_color=8DA2FF" alt="GitHub statistics" />
@@ -206,7 +210,7 @@ My mechanical engineering background shapes how I approach software development:
 
 ---
 
-## Let's Connect
+## 🖇️ Let's Connect
 
 If you’re building something for the web, exploring AI, or have an interesting engineering problem, I’d love to hear from you. Reach out through my portfolio, GitHub, or LinkedIn.
 
