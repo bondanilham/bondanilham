@@ -12,25 +12,55 @@ My engineering background shapes how I approach software development: breaking d
 
 ## Tech Stack
 
-**Languages**
+## 💻 Languages & markup
 
-JavaScript · TypeScript · Python · C++
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
-**Frontend**
+## 🎨 Frontend & mobile
 
-React · Next.js · React Native · Redux Toolkit · Tailwind CSS
+![React](https://img.shields.io/badge/REACT-087EA4?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/TAILWIND_CSS-0F766E?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/BOOTSTRAP-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![React Native](https://img.shields.io/badge/REACT_NATIVE-149ECA?style=for-the-badge&logo=react&logoColor=white)
+![Expo](https://img.shields.io/badge/EXPO-000020?style=for-the-badge&logo=expo&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-B4A078?style=for-the-badge&logo=ejs&logoColor=white)
 
-**Backend**
+## ⚙️ Backend & APIs
 
-Node.js · Express.js · REST APIs · GraphQL · Socket.IO
+![Node.js](https://img.shields.io/badge/NODE.JS-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/EXPRESS.JS-404D59?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NESTJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=swagger&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GRAPHQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![Apollo Client](https://img.shields.io/badge/APOLLO_CLIENT-311C87?style=for-the-badge&logo=apollographql&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/SOCKET.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-D63AFF?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Axios](https://img.shields.io/badge/AXIOS-671DDF?style=for-the-badge&logo=axios&logoColor=white)
 
-**Databases**
+## 🗄️ Databases & caching
 
-PostgreSQL · MongoDB · Supabase · Redis
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MONGODB-00684A?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/REDIS-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Sequelize](https://img.shields.io/badge/SEQUELIZE-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white)
 
-**Tools & Services**
+## 🧪 Testing & validation
 
-Git · GitHub · Postman · Docker · Google Cloud
+![Jest](https://img.shields.io/badge/JEST-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Supertest](https://img.shields.io/badge/SUPERTEST-2695CA?style=for-the-badge)
+![Zod](https://img.shields.io/badge/ZOD-3068B7?style=for-the-badge&logo=zod&logoColor=white)
+
+## 🛠️ Tools & integrations
+
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Google OAuth](https://img.shields.io/badge/GOOGLE_OAUTH-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Gemini API](https://img.shields.io/badge/GEMINI_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ## Featured Projects
 
